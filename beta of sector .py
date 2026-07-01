@@ -40,6 +40,6 @@ mean_beta = statistics.mean(unlevered_betas)
 median_beta = statistics.median(unlevered_betas)
 print(f"Mean Unlevered Beta   : {mean_beta:.4f}")
 print(f"Median Unlevered Beta : {median_beta:.4f}")
-    
+print(2)
 
     
